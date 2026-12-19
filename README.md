@@ -1,10 +1,10 @@
 # epubProbe utility in Python
 
-This repo contains the `epubprobe` utility in Python code.
+**epubprobe** is a zero-dependency Python CLI tool built on the standard library to extract metadata and internal structure details from **EPUB** and **EPUB 3** files.
 
-This utility allows to get information from a EPUB file, getting information about:
-
-* epub metadata
+### Extracted Information
+- EPUB publication metadata (such as title, creator, language, and identifiers)
+- Internal archive layout, OPF manifest, and spine structure
 
 ## Requirements
 
