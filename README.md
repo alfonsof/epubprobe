@@ -8,11 +8,7 @@
 
 ## Requirements
 
-* You must have the following installed:
-  * Python 3
-
-* The code was written for:
-  * Python 3
+- Python 3.x (standard library only; no third-party Python packages or external binaries required)
 
 ## Use a Virtual Environment
 
