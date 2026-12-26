@@ -8,7 +8,8 @@
 
 ## Requirements
 
-- Python 3.x (standard library only; no third-party Python packages or external binaries required)
+- **Python**: 3.x
+- **Packages**: standard library only; no third-party Python packages or external binaries required.
 
 ## Use a Virtual Environment
 
